@@ -11,7 +11,7 @@
    "fonts": "Fonts: Berkshire Swash and Bricolage Grotesque (SIL OFL). Icons: Material Design Icons (Apache 2.0). Code: MIT.",
    "load_failed": "The elves dropped a parcel: the soundboard failed to load. Try reloading the page.",
    "sibling": "🎃 Its sister for October: the Halloween Soundboard",
-   "privacy": "Nothing you do here leaves your browser: favourites, hidden sounds and presets are stored on this device only, and the microphone (hush) is listened to right here, never recorded or sent."
+   "privacy": "Favourites, hidden sounds and presets are stored on this device only, and the microphone (hush) is listened to right here, never recorded or sent."
   },
   "fr": {
    "title": "Boîte à sons de Noël",
@@ -21,7 +21,7 @@
    "fonts": "Polices : Berkshire Swash et Bricolage Grotesque (SIL OFL). Icônes : Material Design Icons (Apache 2.0). Code : MIT.",
    "load_failed": "Les lutins ont fait tomber un paquet : la boîte à sons n'a pas pu se charger. Rechargez la page.",
    "sibling": "🎃 Sa sœur d'octobre : la boîte à sons d'Halloween",
-   "privacy": "Rien de ce que vous faites ici ne quitte votre navigateur : favoris, sons masqués et préréglages restent sur cet appareil, et le micro (silence au moindre bruit) est écouté sur place, jamais enregistré ni envoyé."
+   "privacy": "Favoris, sons masqués et préréglages restent sur cet appareil, et le micro (silence au moindre bruit) est écouté sur place, jamais enregistré ni envoyé."
   }
  }
 }
